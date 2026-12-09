@@ -45,3 +45,51 @@
 4. **Collect Feedback & Adapt Responses**  
    - Example: If the user rejects a wellness suggestion, the assistant adapts next time.  
    - Maintain a **local memory file** (JSON/CSV) for preferences.  
+
+5. **(Optional) Integrate Basic Memory**  
+   - Store user interaction data.  
+   - Adapt tasks and suggestions automatically in future prompts.  
+
+---
+
+## Expected Output  
+
+### Example LLM Response  
+
+**Personal Productivity Assistant Features:**  
+
+✅ **Daily Task Manager**  
+- Accepts natural language tasks (*“Remind me to call mom at 6 PM”*).  
+- Organizes by **priority** & **deadline**.  
+- Provides **daily summaries**.  
+
+✅ **Smart Scheduler**  
+- Context-aware event scheduling.  
+- Detects **conflicts/overlaps**.  
+- Suggests free time slots.  
+
+✅ **Wellness Tips Generator**  
+- Suggests hydration reminders, posture breaks, quick workouts.  
+- Learns preferences (e.g., walking > yoga).  
+
+✅ **General Query Handling**  
+- Responds to common queries.  
+- Summarizes weekly/daily agendas concisely.
+
+<img width="1124" height="1010" alt="image" src="https://github.com/user-attachments/assets/37d0969f-a8d8-4ac6-bea4-0559b481810e" />
+
+
+
+---
+
+# Result: 
+
+The lab exercise resulted in the creation of a prototype concept for a personal assistant powered by large language models. Students were able to:
+
+ Understand how to tailor LLM prompts to real-life applications.
+
+ Foster creativity by designing features suited to their personal or academic lives.
+
+ Learn prompt engineering techniques for optimal interaction with AI tools.
+
+ Experience the versatility and utility of generative AI in solving everyday problems.
